@@ -1,4 +1,4 @@
-# Análise Crítica de Caso ágil: Sony (Stuttgart Technology Center) & agile42
+# Análise Crítica de Caso Ágil: Sony & agile42
 
 > Estudo analítico e crítico sob a perspectiva de um **Scrum Master** sobre a adoção do Scrum em um contexto de P&D complexo (algoritmos de vídeo em tempo real para drivers de GPU, integração com fornecedor externo de hardware e colaboração internacional com a Sony Japan).
 
